@@ -1,0 +1,18 @@
+# Versions used for every run in the report (Python 3.11.9, Windows 11, NVIDIA RTX 2080 8 GB).
+# torch: install the CUDA build that matches your GPU from pytorch.org (the runs used 2.14.1+cu126).
+tensorflow==2.18.1
+tf_keras==2.18.0
+keras==3.15.1
+torch==2.14.1
+transformers==4.57.6
+accelerate==1.15.0
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface_hub==0.36.2
+openai==3.40.0
+numpy==2.0.2
+pandas==2.2.3
+scikit-learn==1.9.1
+scipy==1.17.1
+h5py==3.16.0
+matplotlib==3.11.2

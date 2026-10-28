@@ -1,0 +1,11 @@
+# The authors' code and Yahoo A1 (fetched or placed by the user, never committed)
+/upstream/
+# Model weights, rating files built from the data, run outputs and work copies
+/home/
+/ratings/
+/runs/
+/work/
+__pycache__/
+*.npz
+*.h5
+.env
