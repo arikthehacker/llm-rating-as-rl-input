@@ -1,0 +1,6 @@
+Episode 1: Precision:1.0, Recall:0.5, F1-score:0.6666666666666666, AUPR:0.8205863808322824, series:real_6.csv
+Episode 2: Precision:0.061224489795918366, Recall:0.5625, F1-score:0.11042944785276074, AUPR:0.2960375237543874, series:real_60.csv
+Episode 3: Precision:0.09933774834437085, Recall:0.625, F1-score:0.17142857142857143, AUPR:0.37279634430217373, series:real_61.csv
+Episode 4: Precision:0.3076923076923077, Recall:0.8, F1-score:0.4444444444444444, AUPR:0.2993939393939394, series:real_62.csv
+Episode 5: Precision:0.46153846153846156, Recall:0.75, F1-score:0.5714285714285714, AUPR:0.844758064516129, series:real_63.csv
+Episode 6: Precision:0.0, Recall:0.0, F1-score:0.0, AUPR:nan, series:real_64.csv

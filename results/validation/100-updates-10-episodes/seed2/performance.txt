@@ -1,0 +1,6 @@
+Episode 1: Precision:0.0, Recall:0.0, F1-score:0.0, AUPR:0.004940581995179337, series:real_6.csv
+Episode 2: Precision:0.0, Recall:0.0, F1-score:0.0, AUPR:0.09237159028150095, series:real_60.csv
+Episode 3: Precision:0.0, Recall:0.0, F1-score:0.0, AUPR:0.016046800671464648, series:real_61.csv
+Episode 4: Precision:0.0, Recall:0.0, F1-score:0.0, AUPR:0.5364835164835164, series:real_62.csv
+Episode 5: Precision:0.0, Recall:0.0, F1-score:0.0, AUPR:0.014870147517754938, series:real_63.csv
+Episode 6: Precision:0.0, Recall:0.0, F1-score:0.0, AUPR:nan, series:real_64.csv
