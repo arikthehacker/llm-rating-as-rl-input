@@ -1,0 +1,30 @@
+{
+  "status": "ok",
+  "seed": 4,
+  "llm_choice": "llama-3",
+  "single_load": true,
+  "prompt_variant": "cache",
+  "phi_scale": "1.0",
+  "prefill_stats": null,
+  "cache_stats": {
+    "rater": "oracle",
+    "calls": 5249,
+    "hits": 5249,
+    "live": 0,
+    "live_failed": 0
+  },
+  "workdir": "w4",
+  "subs": [],
+  "patches": [
+    "epochs100.py"
+  ],
+  "input_rater": null,
+  "paper_commit": "bff5998008674a9fef269e0288b9b8b6387dd08a",
+  "entry": "myasp-A1.py -> train_wrapper(200, 1000, 0.96)",
+  "elapsed_seconds": 168.0,
+  "python": "3.11.9",
+  "torch": "2.14.1+cu126",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "started": "2026-10-30 04:49:17"
+}

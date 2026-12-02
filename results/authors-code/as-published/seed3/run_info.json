@@ -1,0 +1,15 @@
+{
+  "status": "ok",
+  "seed": 3,
+  "llm_choice": "llama-3",
+  "single_load": true,
+  "prompt_variant": "orig",
+  "paper_commit": "bff5998008674a9fef269e0288b9b8b6387dd08a",
+  "entry": "myasp-A1.py -> train_wrapper(200, 1000, 0.96)",
+  "elapsed_seconds": 569.7,
+  "python": "3.11.9",
+  "torch": "2.14.1+cu126",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "started": "2026-10-29 20:31:51"
+}

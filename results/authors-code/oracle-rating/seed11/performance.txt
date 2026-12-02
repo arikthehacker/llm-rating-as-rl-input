@@ -1,0 +1,6 @@
+Episode 1: Precision:0.1388888888888889, Recall:0.29411764705882354, F1-score:0.18867924528301888
+Episode 2: Precision:0.4, Recall:0.6666666666666666, F1-score:0.5
+Episode 3: Precision:0.65, Recall:0.5652173913043478, F1-score:0.6046511627906976
+Episode 4: Precision:0.05327868852459016, Recall:0.21311475409836064, F1-score:0.08524590163934426
+Episode 5: Precision:0.3125, Recall:0.5, F1-score:0.38461538461538464
+Episode 6: Precision:0.0, Recall:0.0, F1-score:0.0

@@ -1,0 +1,22 @@
+{
+  "status": "ok",
+  "seed": 5,
+  "llm_choice": "none",
+  "single_load": true,
+  "prompt_variant": "orig",
+  "phi_scale": "0",
+  "prefill_stats": null,
+  "cache_stats": null,
+  "workdir": "w1",
+  "subs": [],
+  "patches": [],
+  "input_rater": null,
+  "paper_commit": "bff5998008674a9fef269e0288b9b8b6387dd08a",
+  "entry": "myasp-A1.py -> train_wrapper(200, 1000, 0.96)",
+  "elapsed_seconds": 167.2,
+  "python": "3.11.9",
+  "torch": "2.14.1+cu126",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "started": "2026-10-29 23:37:30"
+}
