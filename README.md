@@ -112,6 +112,11 @@ training budget: real_6, 60, 61, 62, 63, 64 (sorted positions 55-60). Training: 
 - Claude Haiku's answers vary between calls, so a rebuilt Haiku rating file will differ from the saved one.
 - On Windows, set `PYTHONIOENCODING=utf-8` (the experiment scripts do). Use `python3` where `python` is not on the path.
 
+## License
+
+MIT (`LICENSE`), for the code and results in this repository. The authors' code, Yahoo A1 and Llama-3.2-3B
+are not included and keep their own terms.
+
 ## References
 
 - B. Golchin, B. Rekabdar, and D. Justo, "LLM-enhanced reinforcement learning for time series anomaly detection,"
